@@ -1,0 +1,18 @@
+/* Emberbanner Tactics page shell: one centred 1280x800 canvas, letterboxed. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; height: 100%; overflow: hidden;
+  background: radial-gradient(120% 120% at 50% 0%, #2a1d2e 0%, #14101c 55%, #0b0910 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { position: fixed; inset: 0; display: grid; place-items: center; }
+#game {
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw / 1.6));
+  display: block; cursor: pointer; touch-action: none;
+  box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,190,90,.18);
+}
+#status {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
